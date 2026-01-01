@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Backround Color Generator</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.6s ease;
+    }
+
+    body.dark {
+      background-color: #111;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+      animation: fadeIn 0.8s ease;
+      width: 300px;
+      transition: 0.4s ease, color 0.4s ease;
+    }
+
+    body.dark .card {
+      background: #1f1f1f;
+      color: #ffffff;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+    }
+
+    #colorCode {
+      font-weight: bold;
+      margin: 10px 0;
+      letter-spacing: 1px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #007bff;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease,0.3s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #0056b3;
+    }
+
+    .toggle {
+      margin-top: 15px;
+      cursor: pointer;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>Random bg Color</h2>
+    <p id="colorCode">#FFFFFF</p>
+    <button class="btn" id="generate">change Color</button>
+    <button class="btn" id="copy">Copy Color</button>
+    <div class="toggle" id="mode">🌙 Dark Mode</div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
